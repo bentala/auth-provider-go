@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #2563eb;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
